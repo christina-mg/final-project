@@ -1,0 +1,118 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100dvh;
+  width: 100%;
+    background-color: #361b32;
+    margin: 0px;
+}
+
+main{
+  margin-left: 1.25em;
+  margin-right: 1.25em;
+}
+
+.navbar{
+  text-decoration: none;
+  background-color: #111027;
+  float: center;
+}
+
+.navbar a{
+  color: #c2be92;
+  text-shadow: 0.0625em 0.0625em #77384e;
+  background-color: #111027;
+  font-family: "Caramel", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.25em;
+  padding: 0.9375em;
+  text-align: center;
+
+}
+
+.navbar a:hover{
+  background-color:#070717 ;
+
+}
+
+h1{
+  color: #538482;
+  font-family: "Fleur De Leah", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3.125em;
+  text-align: center;
+  background-color: #111027;
+}
+
+h2{
+  color: #538482;
+  font-family: "Fleur De Leah", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 3.125em;
+  text-align: left;
+  background-color: #111027;
+}
+
+a{
+  place-items: center;
+  text-decoration: none;
+  color: #c2be92;
+  text-shadow: 0.0625em 0.0625em #77384e;
+  font-family: "Caramel", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2.25em;
+  text-align: left;
+}
+
+.containter{
+    display: flex;
+    border: 0.625em #111027;
+    height: 90vh;
+}
+
+.box{
+  text-align: center;
+    margin-left: auto;
+}
+
+#me{
+  display: flex;
+align-self: start;
+flex-direction: row;
+flex-wrap: nowrap;
+justify-content: space-between;
+}
+
+#box{
+  background-color: #c2be92;
+  font-size: 1.25em;
+  width: 47.1875em;
+  height: 27.8125em;
+}
+
+header {
+  display: flex;
+  flex-direction:row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  background-color: #111027;
+}
+
+#Logo {
+  width: 9.375em;
+  height: 9.375em;
+}
+
+@media screen and (max-width:600px) {
+  #viewportImage {
+    width: 100%;
+  }
+}
